@@ -1,0 +1,268 @@
+/* 🔷 Font */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Inter', sans-serif;
+}
+
+body {
+  background: #f6f7fb;
+  color: #111;
+}
+
+/* 🔷 Navbar */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 40px;
+  background: white;
+  border-radius: 12px;
+  margin: 15px;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.05);
+}
+
+.logo {
+  font-weight: 600;
+  font-size: 20px;
+}
+
+nav a {
+  margin: 0 10px;
+  text-decoration: none;
+  color: #555;
+  font-size: 14px;
+}
+
+.nav-actions input {
+  padding: 8px 12px;
+  border-radius: 20px;
+  border: 1px solid #ddd;
+}
+
+.nav-actions button {
+  margin-left: 8px;
+  border: none;
+  background: #f1f1f1;
+  padding: 8px 10px;
+  border-radius: 50%;
+  cursor: pointer;
+}
+
+/* 🔷 Hero */
+.hero {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 60px 40px;
+  margin: 20px;
+  background: linear-gradient(135deg, #ffffff, #eef2ff);
+  border-radius: 20px;
+}
+
+.hero-text h1 {
+  font-size: 42px;
+  font-weight: 600;
+}
+
+.hero-text h2 {
+  color: #6a5cff;
+  margin: 10px 0;
+}
+
+.hero-text p {
+  color: #555;
+  margin-bottom: 20px;
+}
+
+.hero button {
+  padding: 12px 25px;
+  border: none;
+  border-radius: 25px;
+  background: linear-gradient(45deg, #6a5cff, #8f7bff);
+  color: white;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.hero button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 20px rgba(106,92,255,0.3);
+}
+
+.hero-image img {
+  width: 400px;
+  border-radius: 15px;
+}
+
+/* 🔷 Categories */
+.categories {
+  margin: 20px 40px;
+}
+
+.category-list {
+  margin-top: 10px;
+}
+
+.category-list button {
+  padding: 8px 14px;
+  margin: 5px;
+  border: none;
+  border-radius: 20px;
+  background: #f1f1f1;
+  cursor: pointer;
+}
+
+/* 🔷 Clubs */
+.clubs {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+  padding: 20px 40px;
+}
+
+.club-card {
+  border-radius: 15px;
+  overflow: hidden;
+  position: relative;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.club-card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  transition: 0.4s;
+}
+
+.club-info {
+  position: absolute;
+  bottom: 0;
+  width: 100%;
+  padding: 10px;
+  background: linear-gradient(to top, rgba(0,0,0,0.7), transparent);
+  color: white;
+}
+
+.club-card:hover img {
+  transform: scale(1.1);
+}
+
+/* 🔷 Achievements */
+.achievements {
+  margin: 40px;
+  padding: 30px;
+  border-radius: 20px;
+  background: linear-gradient(135deg, #6a5cff, #8f7bff);
+  color: white;
+}
+
+.achievement-cards {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 20px;
+}
+
+/* 🔷 Events */
+.events {
+  margin: 40px;
+}
+
+.event-list {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 15px;
+}
+
+.event-card {
+  background: white;
+  border-radius: 12px;
+  padding: 15px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+  transition: 0.3s;
+}
+
+.event-card:hover {
+  transform: translateY(-5px);
+}
+
+.event-card button {
+  margin-top: 10px;
+  padding: 6px 10px;
+  border: none;
+  border-radius: 8px;
+  background: #6a5cff;
+  color: white;
+}
+
+/* 🔷 Gallery */
+.gallery {
+  margin: 40px;
+}
+
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 10px;
+}
+
+.gallery-grid img {
+  width: 100%;
+  border-radius: 10px;
+  transition: 0.3s;
+}
+
+.gallery-grid img:hover {
+  transform: scale(1.05);
+}
+
+/* 🔷 Why Join */
+.why-join {
+  margin: 40px;
+}
+
+.why-cards {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+
+.why-cards div {
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+  text-align: center;
+}
+
+/* 🔷 CTA */
+.cta {
+  margin: 40px;
+  padding: 40px;
+  text-align: center;
+  border-radius: 20px;
+  background: linear-gradient(135deg, #6a5cff, #8f7bff);
+  color: white;
+}
+
+.cta button {
+  margin-top: 15px;
+  padding: 12px 25px;
+  border-radius: 25px;
+  border: none;
+  background: white;
+  color: #6a5cff;
+  cursor: pointer;
+}
+
+/* 🔷 Footer */
+.footer {
+  background: #0f172a;
+  color: white;
+  padding: 40px;
+  display: flex;
+  justify-content: space-between;
+}
